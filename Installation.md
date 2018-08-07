@@ -1,0 +1,1 @@
+To the best of my knowledge, this will be the only page you'd ever require to install Statistical Platform right from scratch. This script also believes to be a foolproof setup to have Statistical Platform onto your system. In case if you run into some problems, feel free to raise an issue.
