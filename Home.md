@@ -1,5 +1,5 @@
 Table of Contents
-* [Installation ] (#)
+* [Installation](https://github.com/tejasavkhattar/StatisticalPlatform/wiki/Installation)
 * [Google Summer Of Code ](#google-sumer-of-code)
 
 ## Google Sumer of Code
