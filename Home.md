@@ -35,11 +35,34 @@ As of now you can signup with your email address and use this app. Since the cod
 #### Phase-II
 > 14th June 2018 - 13th July 2018
 
-The code base of this application was earlier written in React 13 so Mr.Achilles asked me to convert the whole code to React 16 and all the dependent libraries to their latest version. I started exploring React-Code-Mod to convert the code but that wasn't helpful for this project. So I started converting each component individually.(Commit [f296291](https://github.com/tejasavkhattar/StatisticalPlatform/commit/f296291ecc8356ae834f7853488e76545d66f4f8))
+The code base of this application was earlier written in React 13 so Mr.Achilles asked me to convert the whole code to React 16 and all the dependent libraries to their latest version. I started exploring React-Code-Mod to convert the code but that wasn't helpful for this project. So I started converting each component individually.(Commit [f296291](https://github.com/tejasavkhattar/StatisticalPlatform/commit/f296291ecc8356ae834f7853488e76545d66f4f8)). I had never worked on React 13 and everything seemed very different at first, but with time everything became easy. After the conversion still few feactures werent working as there were dependent API methods which had changed. It took me time to figure those breakpoints. in this phase I also worked on designing the UI for the Signin and Signup page. (Commit [4011808](https://github.com/tejasavkhattar/StatisticalPlatform/commit/40118088245c0e6e4277ccc08f7a5855ba5a3930)) The React fronted for these pages use Axios to communicate with the Django API. Also this project uses client-side Routing which was implemented with the help of React Router v4. 
 
 #### Phase-III
 > 14th June 2018 - 13th July 2018
 
+This was the most exciting phase as I had to develop five new functions. The functions were implemeted in the following way.
+1. First data is imported into the app using the read.csv function from R and displayed using Handsontable.js User also has the option to add new rows or edit data in the application itself before analysis.
+2. The user can select the type of analysis to be done from the Navbar and select the input variables.
+3. When user selects the type of analysis the data is sent to the opencpu R server for analysis.
+4. R returns the plots which are displayed on the app.
+5. These plots can be downloaded on to the system as SVG, PNG and PDF
+
+##### Density Plot
+This uses inbuilt density function in R which returns the density values of the input variable and can be directly plotted on the webpage. 
+
+##### Density Based Clustering
+Density-based clustering is a technique that allows to partition data into groups with similar characteristics (clusters) but does not require specifying the number of those groups in advance. In density-based clustering, clusters are defined as dense regions of data points separated by low-density regions. Density is measured by the number of data points within some radius. This function uses Package 'fpc' for determining the clusters and Package 'factoextra' to plot those values on the graph
+
+##### Principal Component Analysis
+Principal Component Analysis is a method of extracting important variables (in form of components) from a large set of variables available in a data set. It extracts low dimensional set of features from a high dimensional data set with a motive to capture as much information as possible. Package 'ggfortify' was used to plot the graph for Principal Component Analysis
+
+##### Distribution Based Clustering
+The clustering model most closely related to statistics is based on distribution models. Distribution-based clustering produces complex models for clusters that can capture correlation and dependence between attributes. CRAN Package 'mclust' was used to aid the plot. It provides functions for parameter estimation via the Expectation-Maximization algorithm for normal mixture models with a variety of covariance structures, and functions for simulation from these models.
+
+##### Support Vector Machine
+The principle behind an SVM classifier (Support Vector Machine) algorithm is to build a hyperplane separating data for different classes. This hyperplane building procedure varies and is the main task of an SVM classifier. The main focus while drawing the hyperplane is on maximizing the distance from hyperplane to the nearest data point of either class. For implementing SVM we can use we can use 'caret' or 'e1071' package in R. I have used 'e1071' in this app.
+<br>
+[![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/7U4LT9bPyqU/0.jpg)](https://www.youtube.com/watch?v=7U4LT9bPyqU)
 ### Future Work
 
 ***
