@@ -117,4 +117,4 @@ $ cd StatisticalPlatform
 ```
 $ npm install
 ```
-All dependencies needed for this app are now installed on your system. Now you can run this app in chrome
+All dependencies needed for this app are now installed on your system. Now you can run this app in chrome. Instruction's on how to run this app can be found [here](https://github.com/tejasavkhattar/StatisticalPlatform/blob/develop/README.md).
