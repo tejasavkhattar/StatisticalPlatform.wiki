@@ -2,7 +2,8 @@ To the best of my knowledge, this will be the only page you'd ever require to in
 
 Make sure you have python 3 installed on your system before proceeding. Open a terminal on your system and follow these steps
 
-If you have  R, Nodejs, Node, npm, pip and virtualenv already installed on your computer feel free to skip these steps.
+If you have curl, R, Nodejs > 8.0, npm > 5.0 , pip and virtualenv already installed on your computer feel free to skip these steps.
+
 * Install R
 ```
 $ sudo apt-key adv --keyserver keyserver.ubuntu.com --recv-keys E298A3A825C0D65DFD57CBB651716619E084DAB9
@@ -72,13 +73,46 @@ $ sudo -i R
 ```
 > install.packages("opencpu")
 ```
-
-Creating a python virtual environment for this specific project.
-* Navigate to the location where you want to create the virtual environment(venv is the name of environment you can change it) and then 
+* Initiate opencpu
 ```
-$ virtualenv venv
+> library(opencpu)
+```
+* install opencpu app
+```
+> opencpu::install_apps("tejasavkhattar/testpackage")
+```
+Now clone git repository on Desktop
+```
+$ git clone https://github.com/tejasavkhattar/StatisticalPlatform.git
+```
+Move to develop branch
+```
+$ git checkout develop
+```
+Creating a python virtual environment for this specific project and installing django dependencies.
+* Navigate to Desktop and create a virtual environment(StatisticalEnv is the name of the environment)
+```
+$ virtualenv StatisticalEnv
 ```
 * Activate the environment
 ```
-$ source venv/bin/activate
+$ source StatisticalEnv/bin/activate
 ```
+* Move to the root of the project
+```
+$ cd StatisticalPlatform
+```
+* Install the requirements file
+```
+$ pip install -r requirements.txt
+```
+Installing Node Dependencies
+* Start a new terminal and navigate to the project root directory
+```
+$ cd StatisticalPlatform
+```
+* Install dependencies
+```
+$ npm install
+```
+All dependencies needed for this app are now installed on your system. Now you can run this app in chrome
