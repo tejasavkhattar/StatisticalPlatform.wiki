@@ -48,16 +48,24 @@ This was the most exciting phase as I had to develop five new functions. The fun
 5. These plots can be downloaded on to the system as SVG, PNG and PDF
 
 ##### Density Plot
-This uses inbuilt density function in R which returns the density values of the input variable and can be directly plotted on the webpage. 
+This uses inbuilt density function in R which returns the density values of the input variable and can be directly plotted on the webpage.
+<br>
+[![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/umJoi4nhWeo/0.jpg)](https://www.youtube.com/watch?v=umJoi4nhWeo) 
 
 ##### Density Based Clustering
 Density-based clustering is a technique that allows to partition data into groups with similar characteristics (clusters) but does not require specifying the number of those groups in advance. In density-based clustering, clusters are defined as dense regions of data points separated by low-density regions. Density is measured by the number of data points within some radius. This function uses Package 'fpc' for determining the clusters and Package 'factoextra' to plot those values on the graph
+<br>
+[![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/7bdYVI5g0eU/0.jpg)](https://www.youtube.com/watch?v=7bdYVI5g0eU)
 
 ##### Principal Component Analysis
 Principal Component Analysis is a method of extracting important variables (in form of components) from a large set of variables available in a data set. It extracts low dimensional set of features from a high dimensional data set with a motive to capture as much information as possible. Package 'ggfortify' was used to plot the graph for Principal Component Analysis
+<br>
+[![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/dNygM3qh4NY/0.jpg)](https://www.youtube.com/watch?v=dNygM3qh4NY)
 
 ##### Distribution Based Clustering
 The clustering model most closely related to statistics is based on distribution models. Distribution-based clustering produces complex models for clusters that can capture correlation and dependence between attributes. CRAN Package 'mclust' was used to aid the plot. It provides functions for parameter estimation via the Expectation-Maximization algorithm for normal mixture models with a variety of covariance structures, and functions for simulation from these models.
+<br>
+[![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/F7Y6_WABFW0/0.jpg)](https://www.youtube.com/watch?v=F7Y6_WABFW0)
 
 ##### Support Vector Machine
 The principle behind an SVM classifier (Support Vector Machine) algorithm is to build a hyperplane separating data for different classes. This hyperplane building procedure varies and is the main task of an SVM classifier. The main focus while drawing the hyperplane is on maximizing the distance from hyperplane to the nearest data point of either class. For implementing SVM we can use we can use 'caret' or 'e1071' package in R. I have used 'e1071' in this app.
