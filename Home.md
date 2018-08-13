@@ -86,7 +86,7 @@ The principle behind an SVM classifier (Support Vector Machine) algorithm is to 
 ### What I learned
 
 ***
-You can get to know more about my experience on this [https://medium.com/@tejasav1997/gsoc-2018-working-on-interactive-web-platform-for-r-based-data-analysis-at-helikar-labs-4e1afd4730e6](blog) post.
+You can get to know more about my experience on this [blog](https://medium.com/@tejasav1997/gsoc-2018-working-on-interactive-web-platform-for-r-based-data-analysis-at-helikar-labs-4e1afd4730e6) post.
 
 ### Acknowledgements
 ***
