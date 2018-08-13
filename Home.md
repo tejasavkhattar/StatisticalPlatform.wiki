@@ -43,7 +43,7 @@ The code base of this application was earlier written in React 13 so Mr.Achilles
 The React fronted for these pages use Axios to communicate with the Django API. Also this project uses client-side Routing which was implemented with the help of React Router v4. 
 
 #### Phase-III
-> 14th June 2018 - 13th July 2018
+> 14th July 2018 - 14th August 2018
 
 This was the most exciting phase as I had to develop five new functions. The functions were implemeted in the following way.
 1. First data is imported into the app using the read.csv function from R and displayed using Handsontable.js User also has the option to add new rows or edit data in the application itself before analysis.
