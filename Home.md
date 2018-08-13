@@ -7,6 +7,7 @@
 * [Overview ](#overview)
 * [Work this Summer ](#work-this-summer)
 * [Future Work ](#future-work)
+* [What I Learned ](#what-i-learned)
 * [Acknowledgements ](#acknowledgements)
 
 ### Overview
@@ -81,6 +82,11 @@ The principle behind an SVM classifier (Support Vector Machine) algorithm is to 
 * Integrating social media login using Google, Facebook etc.
 * Integrating a mailer service for email verification. As of now, the verification link displays on the Django Terminal and you have to verify it from there.
 * Improving UX for the Landing page and the Home page.
+
+### What I learned
+
+***
+You can get to know more about my experience on this [https://medium.com/@tejasav1997/gsoc-2018-working-on-interactive-web-platform-for-r-based-data-analysis-at-helikar-labs-4e1afd4730e6](blog) post.
 
 ### Acknowledgements
 ***
